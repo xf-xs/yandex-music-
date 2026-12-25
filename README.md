@@ -19,7 +19,7 @@ A music streaming website built with React and Vite.
 ## 🛠️ Technologies
 
 - React
-- Vite
+- Vite 
 - JavaScript (JSX)
 - CSS
 - HTML Audio API
