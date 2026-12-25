@@ -1,16 +1,81 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎵 Yandex Music
 
-Currently, two official plugins are available:
+A music streaming website built with React and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🎧 Music player with real audio playback
+- ▶️ Play and Pause controls
+- ⏭️ Next and Previous tracks
+- 🎚️ Volume control
+- ⏱️ Music progress bar
+- 🔍 Search for tracks and artists
+- ❤️ Like your favorite tracks
+- 📀 Playlists and music collection
+- 📱 Responsive design
+- 🌙 Dark theme inspired by Yandex Music
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript (JSX)
+- CSS
+- HTML Audio API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Go to the project folder:
+
+```bash
+cd yandex-music
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal.
+
+## 📁 Project Structure
+
+```text
+yandex-music/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 🎵 Music Player
+
+The project uses the HTML Audio API to play audio tracks directly in the browser.
+
+**Note:** The current version uses demo audio files. Original songs require authorized audio sources.
+
+## 👨‍💻 Author
+
+
+
+## 📄 License
+
+This project is created for educational and personal purposes.
